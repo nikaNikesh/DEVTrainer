@@ -10,7 +10,7 @@ interface Task {
     descriptionOfTask: string
 }
 
-const GET_TASK_BY_ID_URL = "https://localhost:8443/api/v1/tasks";
+const GET_TASK_BY_ID_URL = "https://trainer-latest.onrender.com/api/v1/tasks";
 
 const getTaskById = createAsyncThunk<
     Task,
