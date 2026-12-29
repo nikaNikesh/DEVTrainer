@@ -101,7 +101,7 @@ const getTasks = createAsyncThunk<
             }
 
             const response: AxiosResponse<TasksData> = await axios.post<TasksData>(
-                'https://localhost:8443/api/v1/tasks',
+                'https://trainer-latest.onrender.com/api/v1/tasks',
                 tasksRequestBody,
                 {withCredentials: true}
             );

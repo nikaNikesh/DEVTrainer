@@ -54,12 +54,12 @@ export const useAuthForm = (mode: AuthMode = 'login') => {
 
         if (mode === 'login') {
             dispatch(authService({
-                url: 'https://localhost:8443/api/v1/auth/authenticate',
+                url: 'https://trainer-latest.onrender.com/api/v1/auth/authenticate',
                 credentials: {email: login, password},
             }));
         } else {
             dispatch(registerService({
-                url: 'https://localhost:8443/api/v1/auth/register',
+                url: 'https://trainer-latest.onrender.com/api/v1/auth/register',
                 credentials: {username, login, password},
             }));
         }

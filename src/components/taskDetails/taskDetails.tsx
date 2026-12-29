@@ -20,7 +20,7 @@ const TaskDetails = (): ReactElement => {
     const {taskId} = useParams();
     const dispatch = useAppDispatch();
     const navigate = useNavigate();
-    const url: string = 'https://localhost:8443/api/v1/tasks';
+    const url: string = 'https://trainer-latest.onrender.com/api/v1/tasks';
     const idForTask: number = Number(taskId);
     const taskFromAdapter = useAppSelector((state) => tasksSelectors.selectById(state, idForTask));
     const taskFromServer = useAppSelector((state) => state.taskDetails.task);
