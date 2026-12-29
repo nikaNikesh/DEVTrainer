@@ -19,7 +19,7 @@ const LogOutPage = (): ReactElement | null => {
     const error = useAppSelector((state) => state.logOut.error);
     const isLogOut = useAppSelector((state) => state.logOut.isLogOut);
     const loading = useAppSelector((state) => state.logOut.loading);
-    const url: string = 'https://localhost:8443/api/v1/auth/logout';
+    const url: string = 'https://trainer-latest.onrender.com/api/v1/auth/logout';
 
     useEffect(() => {
         if (isLogOut) {

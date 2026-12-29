@@ -3,7 +3,7 @@ import axios from "axios";
 
 import {ERROR_MESSAGES} from "../../constants/errorMessages";
 
-const CHECK_AUTH_URL = "https://localhost:8443/api/v1/auth/auth/check";
+const CHECK_AUTH_URL = "https://trainer-latest.onrender.com/api/v1/auth/auth/check";
 
 const checkAuthService = createAsyncThunk<
     boolean,
